@@ -1,4 +1,4 @@
-instalasi
+===========instalasi===============
 
 1. buat projek laravel
 
@@ -9,9 +9,10 @@ instalasi
 
 3. buat login dan crud
 
-cara menggunakan
+==========cara menggunakan=========
 
 1. login
+
 2. lihat daftar user
 3. lihat user
 4. buat user baru
